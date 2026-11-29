@@ -1,0 +1,14 @@
+services:
+  allinssl:
+    image: ghcr.io/digitalpartty/allinssl:latest
+    container_name: allinssl
+    restart: unless-stopped
+    network_mode: bridge
+    ports:
+      - "127.0.0.1:8888:8888"
+    environment:
+      - TZ=Asia/Shanghai
+    env_file:
+      - .env
+    volumes:
+      - /home/ubuntu/allinssl-data:/www/allinssl/data
