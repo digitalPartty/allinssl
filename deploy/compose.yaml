@@ -11,4 +11,4 @@ services:
     env_file:
       - .env
     volumes:
-      - /home/ubuntu/allinssl-data:/www/allinssl/data
+      - /data/docker/allinssl:/www/allinssl/data
